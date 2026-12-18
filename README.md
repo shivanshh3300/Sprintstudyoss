@@ -10,6 +10,29 @@
 
 StudySprint is built into **MY STUDY OS 2028**, an IPMAT preparation workspace (planner, syllabus tracker, practice arena, mocks, revision and AI mentor). The study tracker, dashboard and alerts work on their own — **no login, no sign-up and no server needed**. All data is saved in the browser and is still there after a refresh or reopening.
 
+**Preparing for IPMAT** (Integrated Programme in Management Aptitude Test) demands balancing Quantitative Ability (QA), Verbal Ability (VA), and Logical Reasoning (LR) under intense time pressure. Most aspirants lag in two critical areas: consistent question practice and time management. StudySprint directly solves these gaps:
+
+IPMAT Pain Point
+
+**How StudySprint Solves It**
+
+Lagging in Question Practice
+
+Includes 1,000+ practice questions via smart chapter mixes and practice drills so students never run out of quality questions on weak chapters.
+
+Poor Time Management
+
+Features a persistent header Focus Stopwatch (00:00:00 Start) and a time-blocked Daily Planner to build exam-level speed, pacing, and daily discipline.
+
+Unclear Syllabus Priority
+
+Built-in IPMAT Syllabus & Chapter Mastery Tracker with topic weightages (Algebra, Number System, Percentages, Profit & Loss, Reading Comprehension) and completion toggles.
+
+Repeated Mistakes
+
+Combines Visual Test & Score Analytics (Correct, Incorrect, Unattempted, accuracy %) with a dedicated Mistake Notebook for targeted revision.
+
+
 ---
 
 ## 🎯 The problem
@@ -96,9 +119,8 @@ Responsive from 320 px phones to wide desktops, with no horizontal scrolling, la
 ## 🧰 Tools, libraries and AI used
 
 **AI tools**
-- **Claude (Anthropic)** — helped audit, build, test and polish the app and write this README
-- **ChatGPT (OpenAI)** — helped in earlier development of the study tracker
-- **Gemini API (Google)** — powers the AI Study Mentor and AI practice features, called only through a Vercel serverless function so the key never reaches the browser
+- **Claude (Anthropic)** — helped test and polish the app and write 
+- **ChatGPT (OpenAI)** — helped in earlier development of the studyos also in many errors
 
 **Libraries and services**
 - HTML, CSS, JavaScript (ES modules) — no framework and no build step
