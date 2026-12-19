@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | 🌐 **Live app** | https://sprintstudyyoss.vercel.app *(opens without login or password)* |
-| 🎬 **Explanation video** | [▶ Watch the 2–3 minute video](PASTE_YOUR_DRIVE_LINK_HERE) |
+| 🎬 **Explanation video** | [▶ Watch the 2–3 minute video](https://drive.google.com/file/d/1273TRmOvMkAHg1bvV7BhawG2m1JGufDu/view?usp=drivesdk) |
 | 🏆 **Built for** | IAIB 2026 — StudySprint problem statement |
 
 StudySprint is built into **MY STUDY OS 2028**, an IPMAT preparation workspace (planner, syllabus tracker, practice arena, mocks, revision and AI mentor). The study tracker, dashboard and alerts work on their own — **no login, no sign-up and no server needed**. All data is saved in the browser and is still there after a refresh or reopening.
@@ -119,7 +119,7 @@ Responsive from 320 px phones to wide desktops, with no horizontal scrolling, la
 ## 🧰 Tools, libraries and AI used
 
 **AI tools**
-- **Claude (Anthropic)** — helped test and polish the app and write 
+- **(Gemini)** — helped test and polish the app and write 
 - **ChatGPT (OpenAI)** — helped in earlier development of the studyos also in many errors
 
 **Libraries and services**
